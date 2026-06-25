@@ -1,0 +1,10 @@
+{
+    "name": "cute-markhor-store/order-system",
+    "description": "Cute Markhor Store – Order Email System",
+    "require": {
+        "phpmailer/phpmailer": "^6.9"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}
