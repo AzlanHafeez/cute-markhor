@@ -12,7 +12,7 @@
 // ─── ADMIN CONFIG ────────────────────────────────────────────
 define('ADMIN_EMAIL',        'azlanhafeez329@gmail.com');
 define('GMAIL_USER',         'azlanhafeez329@gmail.com');
-define('GMAIL_APP_PASSWORD', 'ENTER_YOUR_APP_PASSWORD_HERE');  // <-- sirf yeh change karo
+define('GMAIL_APP_PASSWORD', 'coie kjok guuw urkt');  // <-- sirf yeh change karo
 define('MAX_FILE_SIZE',      5 * 1024 * 1024);                 // 5 MB
 // ─────────────────────────────────────────────────────────────
 
